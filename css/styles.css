@@ -1,0 +1,53 @@
+/* Fondo general */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar {
+    padding: 5px 20px;
+    min-height: 70px;
+}
+
+.navbar-brand img {
+    height: 70px;
+    width: auto;
+    margin-left: 80px;
+
+}
+
+/* Slider */
+#sliderPrincipal img {
+    height: 400px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+/* Tarjetas */
+.card {
+    transition: transform 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Imagen de productos */
+.card-img-top {
+    background-color: white;
+}
+
+/* Botones */
+.btn-primary,
+.btn-success,
+.btn-warning {
+    border-radius: 20px;
+}
+
+/* Títulos */
+h1,
+h3 {
+    font-weight: bold;
+}
